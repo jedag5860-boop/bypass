@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FF KIPAS - Verifikasi UID</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="card">
+            <div class="header">
+                <h1>FF KIPAS PRIVATE SERVER</h1>
+                <p>VERIFY YOUR UID</p>
+            </div>
+            
+            <div class="form-container">
+                <form id="verifyForm">
+                    <div class="input-group">
+                        <input type="text" id="uid" placeholder="Enter your Free Fire UID" required>
+                        <span class="icon">🔒</span>
+                    </div>
+                    <button type="submit" id="verifyBtn">
+                        <span>🔗 VERIFY UID</span>
+                        <div class="loader" id="loader"></div>
+                    </button>
+                </form>
+            </div>
+
+            <div id="result" class="result hidden">
+                <div class="result-content">
+                    <div class="checkmark">✓</div>
+                    <h3 id="resultMessage"></h3>
+                    <div id="details"></div>
+                </div>
+            </div>
+
+            <div class="footer">
+                <p>© 2026 Kipas Private Server. All rights reserved.</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
